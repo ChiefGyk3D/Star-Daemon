@@ -1,5 +1,12 @@
 # Recent Changes Summary
 
+## Changes Made on November 29, 2026
+
+### 🔁 GYST Callers Re-pinned to v1.41.0
+
+- All GitHub Actions callers of `git-your-ship-together` are re-pinned to v1.41.0 (pinned by commit, `# v1.41.0` comment).
+- `pull-requests: read` was added to the caller jobs that need it.
+
 ## Changes Made on October 26, 2025
 
 ### 🗑️ Twitter/X Support Removed
