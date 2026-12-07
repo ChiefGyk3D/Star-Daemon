@@ -574,9 +574,9 @@ libipld==3.5.0 \
     --hash=sha256:fcc88b32d349abf8aaa44b245bb0091899ea4eb49c0d087adabbb42771ef78d6 \
     --hash=sha256:ffd2d8ecbdf17d7b2634cd76460075ccb4ea68b0ff5822a07201a2063fd95d65
     # via atproto
-mastodon-py==2.3.3 \
-    --hash=sha256:12fccdbc3765bb4d06079eb7cf8e37aca6d06ec6a48da993141dd865955d5444 \
-    --hash=sha256:a3cda3db86d65809957c978aef8ac7fb3dfc93abfeda3f1c6bdef4c79090ab7b
+mastodon-py==2.4.0 \
+    --hash=sha256:b4de75b8d2e36acf741bc81184d4ebf91369f7f12fbc6d88ff8ebd3a389f5bdb \
+    --hash=sha256:f21ccd57cc24e454fc2b60f1ec3ab372110bb409e4f3feb664ca129320f27dbd
     # via
     #   -r requirements.in
     #   hypeman-social
